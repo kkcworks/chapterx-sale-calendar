@@ -1,8 +1,8 @@
 {
- "exportedAt": "2026-12-21T11:12:00+09:00",
+ "exportedAt": "2026-12-21T17:30:00+09:00",
  "source": "github (source of truth)",
  "brand": "챕터엑스",
- "count": 17,
+ "count": 18,
  "events": [
   {
    "id": "cx-musinsa-yearend-sale",
@@ -505,6 +505,21 @@
    },
    "memo": "롯데온 패션퍼스트위크(1/1–1/10)와 시트 기준 비교(매칭 21개): 에이블리가 더 낮음 0 · 롯데온이 더 낮음 7 · 동일 14. 피그먼트 CP 후디·맨투맨·조거는 두 플랫폼 최종가가 동일(63,400 / 56,400). 브랜드 페이지(실측용): https://mobile.a-bly.com/markets/105679",
    "updatedAt": "2026-12-18T18:05:00+09:00"
+  },
+  {
+   "id": "cx-offline-ddp-running-expo-2703",
+   "platform": "기타",
+   "name": "동대문 DDP 러닝 엑스포 (오프라인)",
+   "start": "2027-03-19",
+   "end": "2027-03-23",
+   "kind": "main",
+   "confirmed": false,
+   "cond": "오프라인 이벤트 · 서울 동대문 DDP · 3/19(금) – 3/23(화) · 사용자 요청으로 등록(12/21)",
+   "coupon": "",
+   "couponNote": "",
+   "cats": {},
+   "memo": "온라인 플랫폼 기획전이 아니므로 카테고리별 최저가 비교(best)에서 제외. 부스 구성·현장 할인 여부는 미확인.",
+   "updatedAt": "2026-12-21T17:30:00+09:00"
   }
  ],
  "ads": [
